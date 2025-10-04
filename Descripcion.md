@@ -26,5 +26,5 @@ El propósito del proyecto es mostrar cómo una marca de cosméticos puede prese
 
 ## 🔗 Navegación
 - [Volver al Inicio](Home)
-- [[Guía del Usuario]]
-- [[Especificaciones Técnicas]]
+- [[Guia]]
+- [[Especificaciones]]

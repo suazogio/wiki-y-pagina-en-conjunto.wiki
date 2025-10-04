@@ -7,9 +7,9 @@ Este trabajo fue desarrollado por el equipo *Innovación & Belleza* como parte d
 
 ## 📘 Contenido Principal
 
-- [[descripcion]]
-- [[guia]]
-- [[Especificacion]]
+- [[Descripcion]]
+- [[Guia]]
+- [[Especificaciones]]
 
 ---
 

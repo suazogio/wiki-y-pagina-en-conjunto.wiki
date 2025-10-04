@@ -11,3 +11,10 @@
 ---
 
 ## 🧩 Estructura del Proyecto
+📁 beautyglow
+┣ 📜 index.html
+┣ 📜 productos.html
+┣ 📜 contacto.html
+┣ 📁 css/
+┃ ┗ 📜 style.css
+┗ 📁 img/

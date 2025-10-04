@@ -26,5 +26,5 @@ El sitio está disponible en:
 
 ## 🔗 Navegación
 - [Volver al Inicio](Home)
-- [[Descripción del Proyecto]]
-- [[Especificaciones Técnicas]]
+- [[Descripción]]
+- [[Especificaciones]]

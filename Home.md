@@ -18,8 +18,3 @@ Crear un sitio web visualmente atractivo y funcional que promueva el uso respons
 
 ---
 
-## 👥 Integrantes del Equipo
-- Integrante 1  
-- Integrante 2  
-- Integrante 3  
-- Integrante 4
